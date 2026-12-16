@@ -13,6 +13,13 @@ export default function ContactPage() {
       <li>Book a call: <a className="underline" href={site.bookingUrl}>{site.bookingLabel}</a></li>
       <li>Freelancer: <a className="underline" href="https://www.freelancer.com/u/cpstechsol">freelancer.com/u/cpstechsol</a></li>
     </ul>
+    <h2 className="mt-14 text-3xl">Follow Asaan Digital</h2>
+    <ul className="mt-6 max-w-3xl space-y-4">
+      <li>Facebook: <a className="underline" href="https://www.facebook.com/profile.php?id=1148472461673223">Asaan Digital on Facebook</a></li>
+      <li>X: <a className="underline" href="https://x.com/DigitalAsaan">x.com/DigitalAsaan</a></li>
+      <li>Pinterest: <a className="underline" href="https://www.pinterest.com/razafaizan1230/">Asaan Digital on Pinterest</a></li>
+      <li>Freelancer: <a className="underline" href="https://www.freelancer.com/u/cpstechsol">freelancer.com/u/cpstechsol</a></li>
+    </ul>
     <h2 className="mt-14 text-3xl">What to send</h2>
     <ul className="mt-6 max-w-3xl list-disc space-y-2 pl-6 text-muted-foreground">
       <li>What you sell and who your customer is</li>
