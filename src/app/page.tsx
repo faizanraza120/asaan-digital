@@ -14,7 +14,7 @@ export default function Page() {
         <p style={{ letterSpacing: 3, fontSize: 13, textTransform: "uppercase", color: accent, fontWeight: 700 }}>
           Asaan Digital · Karachi, Pakistan
         </p>
-        <h1 style={{ fontSize: "clamp(56px, 11vw, 148px)", lineHeight: 0.95, margin: "12px 0", fontWeight: 900 }}>
+        <h1 className="display" style={{ fontSize: "clamp(56px, 11vw, 148px)", lineHeight: 0.95, margin: "12px 0", fontWeight: 900 }}>
           PORTFOLIO
         </h1>
         <p style={{ fontSize: "clamp(20px, 3vw, 30px)", maxWidth: 820, lineHeight: 1.45 }}>
@@ -33,7 +33,7 @@ export default function Page() {
       </section>
 
       <section style={{ maxWidth: 1200, margin: "0 auto", padding: "30px 24px" }}>
-        <h2 style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 8px" }}>Hum kya banate hain</h2>
+        <h2 className="display" style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 8px" }}>Hum kya banate hain</h2>
         <p style={{ maxWidth: 760, lineHeight: 1.6, fontSize: 18 }}>
           Har service ka apna page hai jahan deliverables, process aur aam sawalon ke
           jawab saaf likhe hain. Koi jhooti claims nahi, koi invented results nahi.
@@ -42,7 +42,7 @@ export default function Page() {
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 18, marginTop: 26 }}>
           {services.map((s) => (
             <Link key={s.slug} href={`/services/${s.slug}`} style={{ background: "#16161f", border: `1px solid ${teal}33`, borderRadius: 18, padding: 24, textDecoration: "none", color: teal }}>
-              <h3 style={{ margin: "0 0 10px", fontSize: 26 }}>{s.name}</h3>
+              <h3 className="display" style={{ margin: "0 0 10px", fontSize: 26 }}>{s.name}</h3>
               <p style={{ lineHeight: 1.55, margin: 0 }}>{s.description}</p>
               <p style={{ color: accent, fontWeight: 700, marginTop: 16 }}>Detail parhein →</p>
             </Link>
@@ -52,7 +52,7 @@ export default function Page() {
 
       <section style={{ background: "#7b2fbe", color: "#ffffff" }}>
         <div style={{ maxWidth: 1200, margin: "0 auto", padding: "56px 24px" }}>
-          <h2 style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 14px" }}>Kaam ka tareeqa</h2>
+          <h2 className="display" style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 14px" }}>Kaam ka tareeqa</h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 22, lineHeight: 1.6, fontSize: 17 }}>
             <p><strong>1. Samjho.</strong> Pehle aap ka product, customer aur offer samjhte hain. Bina samjhe design shuru nahi hota.</p>
             <p><strong>2. Banao.</strong> Script, design ya website ka pehla version aap ko dikhaya jata hai, phir aap ki feedback par theek hota hai.</p>
@@ -63,7 +63,7 @@ export default function Page() {
       </section>
 
       <section style={{ maxWidth: 1200, margin: "0 auto", padding: "50px 24px" }}>
-        <h2 style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 8px" }}>Blog se seekhein</h2>
+        <h2 className="display" style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 8px" }}>Blog se seekhein</h2>
         <p style={{ maxWidth: 760, lineHeight: 1.6, fontSize: 18 }}>
           Small business owners ke liye practical guides: video ads, design, social
           media, websites aur automation. Har article mein wohi baat jo asal kaam mein
@@ -73,7 +73,7 @@ export default function Page() {
           {latest.map((a) => (
             <Link key={a.slug} href={`/blog/${a.slug}`} style={{ background: "#16161f", border: `1px solid ${teal}33`, borderRadius: 18, padding: 22, textDecoration: "none", color: teal }}>
               <p style={{ color: accent, fontWeight: 700, fontSize: 13, letterSpacing: 2, textTransform: "uppercase", margin: "0 0 8px" }}>{a.category}</p>
-              <h3 style={{ margin: "0 0 8px", fontSize: 22, lineHeight: 1.3 }}>{a.title}</h3>
+              <h3 className="display" style={{ margin: "0 0 8px", fontSize: 22, lineHeight: 1.3 }}>{a.title}</h3>
               <p style={{ lineHeight: 1.55, margin: 0 }}>{a.description}</p>
             </Link>
           ))}
@@ -84,7 +84,7 @@ export default function Page() {
       </section>
 
       <section style={{ maxWidth: 1200, margin: "0 auto", padding: "10px 24px 70px" }}>
-        <h2 style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 12px" }}>Team</h2>
+        <h2 className="display" style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 12px" }}>Team</h2>
         <p style={{ maxWidth: 820, lineHeight: 1.65, fontSize: 18 }}>
           Asaan Digital Karachi se chalta hai. Founder Muhammad Faizan Raza Qadri AI
           creative direction, video aur design lead karte hain. Delivery team mein Sir
@@ -94,12 +94,12 @@ export default function Page() {
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 18, marginTop: 26, maxWidth: 700 }}>
           <div style={{ background: "#16161f", borderRadius: 18, padding: 18 }}>
             <img src="/team/faizan-raza.jpg" alt="Faizan Raza, Founder of Asaan Digital" style={{ width: "100%", borderRadius: 12, aspectRatio: "1", objectFit: "cover" }} />
-            <h3 style={{ margin: "14px 0 4px", fontSize: 24 }}>Faizan Raza</h3>
+            <h3 className="display" style={{ margin: "14px 0 4px", fontSize: 24 }}>Faizan Raza</h3>
             <p style={{ margin: 0, lineHeight: 1.5 }}>Founder. AI creative direction, video aur design.</p>
           </div>
           <div style={{ background: "#16161f", borderRadius: 18, padding: 18 }}>
             <img src="/team/zeeshan-raza.jpg" alt="Zeeshan Raza, Co Founder of Asaan Digital" style={{ width: "100%", borderRadius: 12, aspectRatio: "1", objectFit: "cover" }} />
-            <h3 style={{ margin: "14px 0 4px", fontSize: 24 }}>Zeeshan Raza</h3>
+            <h3 className="display" style={{ margin: "14px 0 4px", fontSize: 24 }}>Zeeshan Raza</h3>
             <p style={{ margin: 0, lineHeight: 1.5 }}>Co Founder. Strategy, content aur client direction.</p>
           </div>
         </div>
