@@ -2,16 +2,16 @@ import Link from "next/link";
 import { services } from "@/lib/services";
 import { blogArticles } from "@/lib/blog";
 
-const teal = "#0b3b3a";
-const grey = "#e9eae6";
-const accent = "#c96f2e";
+const teal = "#ffffff";
+const grey = "#0a0a0f";
+const accent = "#a55eea";
 
 export default function Page() {
   const latest = blogArticles.slice(0, 6);
   return (
-    <div style={{ background: grey, color: teal, fontFamily: "Georgia, 'Times New Roman', serif" }}>
+    <div style={{ background: grey, color: teal, fontFamily: "inherit" }}>
       <section style={{ maxWidth: 1200, margin: "0 auto", padding: "72px 24px 40px" }}>
-        <p style={{ letterSpacing: 3, fontSize: 13, textTransform: "uppercase", color: accent, fontFamily: "Arial, sans-serif", fontWeight: 700 }}>
+        <p style={{ letterSpacing: 3, fontSize: 13, textTransform: "uppercase", color: accent, fontWeight: 700 }}>
           Asaan Digital · Karachi, Pakistan
         </p>
         <h1 style={{ fontSize: "clamp(56px, 11vw, 148px)", lineHeight: 0.95, margin: "12px 0", fontWeight: 900 }}>
@@ -22,8 +22,8 @@ export default function Page() {
           small businesses that want enquiries, not just likes. One clear offer, one
           clear message, one clear next step for your customer.
         </p>
-        <div style={{ display: "flex", gap: 14, flexWrap: "wrap", marginTop: 28, fontFamily: "Arial, sans-serif" }}>
-          <a href="https://wa.me/447756625772" style={{ background: teal, color: "#fff", padding: "14px 26px", borderRadius: 999, textDecoration: "none", fontWeight: 700 }}>
+        <div style={{ display: "flex", gap: 14, flexWrap: "wrap", marginTop: 28, fontFamily: "inherit" }}>
+          <a href="https://wa.me/447756625772" style={{ background: "#7b2fbe", color: "#fff", padding: "14px 26px", borderRadius: 999, textDecoration: "none", fontWeight: 700 }}>
             WhatsApp par baat karein
           </a>
           <Link href="/services" style={{ border: `2px solid ${teal}`, color: teal, padding: "12px 24px", borderRadius: 999, textDecoration: "none", fontWeight: 700 }}>
@@ -41,16 +41,16 @@ export default function Page() {
         </p>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 18, marginTop: 26 }}>
           {services.map((s) => (
-            <Link key={s.slug} href={`/services/${s.slug}`} style={{ background: "#f4f4f0", border: `1px solid ${teal}33`, borderRadius: 18, padding: 24, textDecoration: "none", color: teal }}>
+            <Link key={s.slug} href={`/services/${s.slug}`} style={{ background: "#16161f", border: `1px solid ${teal}33`, borderRadius: 18, padding: 24, textDecoration: "none", color: teal }}>
               <h3 style={{ margin: "0 0 10px", fontSize: 26 }}>{s.name}</h3>
               <p style={{ lineHeight: 1.55, margin: 0 }}>{s.description}</p>
-              <p style={{ color: accent, fontWeight: 700, fontFamily: "Arial, sans-serif", marginTop: 16 }}>Detail parhein →</p>
+              <p style={{ color: accent, fontWeight: 700, marginTop: 16 }}>Detail parhein →</p>
             </Link>
           ))}
         </div>
       </section>
 
-      <section style={{ background: teal, color: "#f2f2ec" }}>
+      <section style={{ background: "#7b2fbe", color: "#ffffff" }}>
         <div style={{ maxWidth: 1200, margin: "0 auto", padding: "56px 24px" }}>
           <h2 style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 14px" }}>Kaam ka tareeqa</h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 22, lineHeight: 1.6, fontSize: 17 }}>
@@ -71,14 +71,14 @@ export default function Page() {
         </p>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 18, marginTop: 24 }}>
           {latest.map((a) => (
-            <Link key={a.slug} href={`/blog/${a.slug}`} style={{ background: "#f4f4f0", border: `1px solid ${teal}33`, borderRadius: 18, padding: 22, textDecoration: "none", color: teal }}>
-              <p style={{ color: accent, fontFamily: "Arial, sans-serif", fontWeight: 700, fontSize: 13, letterSpacing: 2, textTransform: "uppercase", margin: "0 0 8px" }}>{a.category}</p>
+            <Link key={a.slug} href={`/blog/${a.slug}`} style={{ background: "#16161f", border: `1px solid ${teal}33`, borderRadius: 18, padding: 22, textDecoration: "none", color: teal }}>
+              <p style={{ color: accent, fontWeight: 700, fontSize: 13, letterSpacing: 2, textTransform: "uppercase", margin: "0 0 8px" }}>{a.category}</p>
               <h3 style={{ margin: "0 0 8px", fontSize: 22, lineHeight: 1.3 }}>{a.title}</h3>
               <p style={{ lineHeight: 1.55, margin: 0 }}>{a.description}</p>
             </Link>
           ))}
         </div>
-        <p style={{ marginTop: 24, fontFamily: "Arial, sans-serif" }}>
+        <p style={{ marginTop: 24, fontFamily: "inherit" }}>
           <Link href="/blog" style={{ color: teal, fontWeight: 700 }}>Saaray articles parhein →</Link>
         </p>
       </section>
@@ -92,18 +92,18 @@ export default function Page() {
           hain. Aap ko seedha unhi logon se baat hoti hai jo kaam karte hain.
         </p>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 18, marginTop: 26, maxWidth: 700 }}>
-          <div style={{ background: "#f4f4f0", borderRadius: 18, padding: 18 }}>
+          <div style={{ background: "#16161f", borderRadius: 18, padding: 18 }}>
             <img src="/team/faizan-raza.jpg" alt="Faizan Raza, Founder of Asaan Digital" style={{ width: "100%", borderRadius: 12, aspectRatio: "1", objectFit: "cover" }} />
             <h3 style={{ margin: "14px 0 4px", fontSize: 24 }}>Faizan Raza</h3>
             <p style={{ margin: 0, lineHeight: 1.5 }}>Founder. AI creative direction, video aur design.</p>
           </div>
-          <div style={{ background: "#f4f4f0", borderRadius: 18, padding: 18 }}>
+          <div style={{ background: "#16161f", borderRadius: 18, padding: 18 }}>
             <img src="/team/zeeshan-raza.jpg" alt="Zeeshan Raza, Co Founder of Asaan Digital" style={{ width: "100%", borderRadius: 12, aspectRatio: "1", objectFit: "cover" }} />
             <h3 style={{ margin: "14px 0 4px", fontSize: 24 }}>Zeeshan Raza</h3>
             <p style={{ margin: 0, lineHeight: 1.5 }}>Co Founder. Strategy, content aur client direction.</p>
           </div>
         </div>
-        <p style={{ fontFamily: "Arial, sans-serif", marginTop: 20 }}>
+        <p style={{ marginTop: 20 }}>
           <Link href="/about" style={{ color: teal, fontWeight: 700 }}>Humare baare mein</Link>
           {" · "}
           <Link href="/contact" style={{ color: teal, fontWeight: 700 }}>Contact</Link>
