@@ -44,3 +44,11 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:va
 .hero-marquee{position:absolute;left:0;right:0;bottom:78px;margin:0}
 .hero-bottom{bottom:24px}
 }
+@media (max-width:680px){
+.agency-hero{min-height:840px}
+.hero-art{top:445px;height:290px}
+.hero-chip.c1{top:4%;left:4%}
+.hero-chip.c2{top:4%;right:4%}
+.hero-chip.c4{bottom:6%;right:4%}
+.hero-marquee{bottom:72px;background:#0b0b10}
+}
