@@ -52,3 +52,8 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:va
 .hero-chip.c4{bottom:6%;right:4%}
 .hero-marquee{bottom:72px;background:#0b0b10}
 }
+.hero-bubbles{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem;pointer-events:auto}
+.hero-bubbles span{padding:.6rem 1.1rem;border-radius:999px;background:rgba(123,47,190,.18);border:1px solid rgba(165,94,234,.8);color:#fff;font-weight:800;font-size:.9rem;animation:heroFloat 5s ease-in-out infinite}
+.hero-bubbles span:nth-child(2){animation-delay:1.2s}
+.hero-bubbles span:nth-child(3){animation-delay:2s}
+@media (max-width:680px){.hero-art{top:500px;height:270px}.agency-hero{min-height:880px}}
