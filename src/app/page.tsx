@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { services } from "@/lib/services";
 import { blogArticles } from "@/lib/blog";
+import { Difference } from "@/components/sections/Difference";
+import { Founders } from "@/components/sections/Founders";
 
 const teal = "#ffffff";
 const grey = "#0a0a0f";
@@ -62,6 +64,7 @@ export default function Page() {
         </div>
       </section>
 
+      <Difference />
       <section style={{ maxWidth: 1200, margin: "0 auto", padding: "50px 24px" }}>
         <h2 className="display" style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 8px" }}>Blog se seekhein</h2>
         <p style={{ maxWidth: 760, lineHeight: 1.6, fontSize: 18 }}>
@@ -83,38 +86,7 @@ export default function Page() {
         </p>
       </section>
 
-      <section style={{ maxWidth: 1200, margin: "0 auto", padding: "10px 24px 70px" }}>
-        <h2 className="display" style={{ fontSize: "clamp(34px, 5vw, 56px)", margin: "0 0 12px" }}>Team</h2>
-        <p style={{ maxWidth: 820, lineHeight: 1.65, fontSize: 18 }}>
-          Asaan Digital Karachi se chalta hai. Founder Muhammad Faizan Raza Qadri AI
-          creative direction, video aur design lead karte hain. Delivery team mein Sir
-          Ahmed software design aur Sir Faiz website, app aur game development sambhalte
-          hain. Aap ko seedha unhi logon se baat hoti hai jo kaam karte hain.
-        </p>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 18, marginTop: 26, maxWidth: 700 }}>
-          <div style={{ background: "#16161f", borderRadius: 18, padding: 18 }}>
-            <img src="/team/faizan-raza.jpg" alt="Faizan Raza, Founder of Asaan Digital" style={{ width: "100%", borderRadius: 12, aspectRatio: "1", objectFit: "cover" }} />
-            <h3 className="display" style={{ margin: "14px 0 4px", fontSize: 24 }}>Faizan Raza</h3>
-            <p style={{ margin: 0, lineHeight: 1.5 }}>Founder. AI creative direction, video aur design.</p>
-          </div>
-          <div style={{ background: "#16161f", borderRadius: 18, padding: 18 }}>
-            <img src="/team/zeeshan-raza.jpg" alt="Zeeshan Raza, Co Founder of Asaan Digital" style={{ width: "100%", borderRadius: 12, aspectRatio: "1", objectFit: "cover" }} />
-            <h3 className="display" style={{ margin: "14px 0 4px", fontSize: 24 }}>Zeeshan Raza</h3>
-            <p style={{ margin: 0, lineHeight: 1.5 }}>Co Founder. Strategy, content aur client direction.</p>
-          </div>
-        </div>
-        <p style={{ marginTop: 20 }}>
-          <Link href="/about" style={{ color: teal, fontWeight: 700 }}>Humare baare mein</Link>
-          {" · "}
-          <Link href="/contact" style={{ color: teal, fontWeight: 700 }}>Contact</Link>
-          {" · "}
-          <Link href="/privacy-policy" style={{ color: teal, fontWeight: 700 }}>Privacy Policy</Link>
-          {" · "}
-          <Link href="/terms" style={{ color: teal, fontWeight: 700 }}>Terms</Link>
-          {" · "}
-          <Link href="/disclaimer" style={{ color: teal, fontWeight: 700 }}>Disclaimer</Link>
-        </p>
-      </section>
+      <Founders />
     </div>
   );
 }
