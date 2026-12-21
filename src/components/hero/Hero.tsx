@@ -22,7 +22,7 @@ export function Hero() {
         </div>
       </div>
       <motion.div className="hero-art" style={reduced ? {} : { y, scale }}>
-        <span className="hero-chip c1">AI Video Ads</span><span className="hero-chip c2">Websites</span><span className="hero-chip c3">Chatbots</span><span className="hero-chip c4">Voice Agents</span><img src={assetPath("/portfolio/creative-studio.jpg")} width="1586" height="992" alt="Chrome play sculpture surrounded by architectural imagery, product advertising, design and video editing frames" fetchPriority="high" />
+        <span className="hero-chip c1">AI Video Ads</span><span className="hero-chip c2">Websites</span><span className="hero-chip c3">Chatbots</span><span className="hero-chip c4">Voice Agents</span><img src={assetPath("/portfolio/creative-studio.png")} width="1586" height="992" alt="Chrome play sculpture surrounded by architectural imagery, product advertising, design and video editing frames" fetchPriority="high" />
       </motion.div>
       <div className="hero-marquee" aria-hidden="true"><div className="hero-marquee-track">{Array.from({length:2}).map((_,i)=>(<span key={i}>AI Video Ads ✦ Video Editing ✦ Graphic Design ✦ Social Media ✦ Websites ✦ Automations ✦ Voice Agents ✦&nbsp;</span>))}</div></div><div className="hero-bottom">
         <a href="#work">Explore selected work <span>↘</span></a>
