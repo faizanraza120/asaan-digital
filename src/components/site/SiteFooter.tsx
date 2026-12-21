@@ -112,7 +112,7 @@ export function SiteFooter() {
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-2 border-t border-line pt-6">
         <p className="label-xs">
-          &copy; {new Date().getFullYear()} {site.name} · <a href="/about">About</a> · <a href="/blog">Blog</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms</a>
+          &copy; {new Date().getFullYear()} {site.name} · <a href="/about">About</a> · <a href="/blog">Blog</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms</a> · <a href="/disclaimer">Disclaimer</a> · <a href="/services">Services</a>
         </p>
         {/* suppressHydrationWarning: the clock is only ever correct on the
             client, so the server render and first client render disagree

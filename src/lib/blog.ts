@@ -1,13 +1,6 @@
-export type BlogSection = { heading: string; paragraphs: string[] };
-export type BlogArticle = {
-  slug: string;
-  category: string;
-  title: string;
-  description: string;
-  intro: string;
-  sections: BlogSection[];
-  related: string[];
-};
+import type { BlogArticle } from "./blog-types";
+import { moreBlogArticles } from "./blog-more";
+export type { BlogArticle, BlogSection } from "./blog-types";
 
 export const blogCategories = [
   "AI Video Ads",
@@ -20,7 +13,7 @@ export const blogCategories = [
 export const authorIntro =
   "I am Muhammad Faizan Raza Qadri, founder of Asaan Digital in Karachi, Pakistan. I help businesses with AI video, websites, design, social media and automation, and I write these guides from the practical work of planning, making and improving content for real offers.";
 
-export const blogArticles: BlogArticle[] = [
+const coreBlogArticles: BlogArticle[] = [
   {
     slug: "ai-video-ads-for-restaurants",
     category: "AI Video Ads",
@@ -292,6 +285,8 @@ export const blogArticles: BlogArticle[] = [
     related: ["website-for-small-business-pakistan", "meta-ads-creative-testing"],
   },
 ];
+
+export const blogArticles: BlogArticle[] = [...coreBlogArticles, ...moreBlogArticles];
 
 export function getArticle(slug: string) {
   return blogArticles.find((a) => a.slug === slug);
