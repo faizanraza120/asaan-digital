@@ -21,3 +21,17 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:va
 .work-note{margin:20px 0 0;color:var(--studio-muted);font-size:12px}
 @media(min-width:681px) and (max-width:1000px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}.work-card-3{grid-column:1/-1;max-width:calc((100% - 26px)/2)}}
 @media(max-width:680px){.work-heading{display:block}.work-grid{grid-template-columns:minmax(0,1fr);margin-top:50px;gap:24px;max-width:520px}.work-meta{padding-bottom:12px}}
+
+/* Hero creative layer: floating chips + marquee */
+.hero-art{position:relative}
+.hero-chip{position:absolute;z-index:3;padding:.55rem 1rem;border-radius:999px;background:rgba(10,10,15,.72);border:1px solid rgba(165,94,234,.65);color:#fff;font-weight:700;font-size:.85rem;backdrop-filter:blur(8px);animation:heroFloat 5s ease-in-out infinite}
+.hero-chip.c1{top:8%;left:4%}
+.hero-chip.c2{top:16%;right:5%;animation-delay:1.2s}
+.hero-chip.c3{bottom:14%;left:7%;animation-delay:2s}
+.hero-chip.c4{bottom:8%;right:8%;animation-delay:.6s}
+@keyframes heroFloat{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1.5deg)}}
+.hero-marquee{overflow:hidden;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);padding:.8rem 0;margin-top:1rem}
+.hero-marquee-track{display:flex;gap:2.5rem;width:max-content;white-space:nowrap;animation:heroMarquee 22s linear infinite;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.hero-marquee-track span{color:#c9a7f5}
+@keyframes heroMarquee{to{transform:translateX(-50%)}}
+@media (max-width:640px){.hero-chip{font-size:.72rem;padding:.4rem .7rem}.hero-chip.c3{display:none}}
